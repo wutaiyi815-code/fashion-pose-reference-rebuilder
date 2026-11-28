@@ -1,2 +1,22 @@
 # fashion-pose-reference-rebuilder
-Codex skill with Chinese usage and invocation examples.
+
+版本 **2026.11.28** · 发布日期 2026-11-28 · 入口 [SKILL.md](SKILL.md)
+
+## 用途
+
+以动作参考照片为编辑底图，用原模特的身份和穿搭重建同一姿态，适合精细模仿头颈、手臂和腿脚位置。
+
+## 在 Codex 中调用
+
+将仓库中的 Skill 文件夹放入 Codex 的 skills 目录，确认入口为 `SKILL.md`。在新对话中复制下面的指令并替换占位内容。
+
+```text
+使用 $fashion-pose-reference-rebuilder。用「动作参考图」作图 1 和固定姿态底图，用「原模特图」作图 2 提供身份和穿搭，输出逐张叠加对照。
+```
+
+## 输入与交付
+
+提交原模特图和动作参考图或库，并指定数量、输出目录、预期比例。首次图序必须为 `[动作参考, 原模特]`。默认沿用参考图的机位、背景和灯光。
+
+Codex 内置生图、Python 与 Pillow。按图自写英文提示词，可对头颈和四肢进行局部校正，交付成图、提示词和叠加报告。
+

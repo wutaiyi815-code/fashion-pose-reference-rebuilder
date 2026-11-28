@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考底图姿态重建"
+  short_description: "以动作参考为底图固定姿态，自主提示词替换模特与穿搭，局部校正并输出叠加对照"
+  default_prompt: "使用 $fashion-pose-reference-rebuilder，以动作参考图为底图重建原模特穿搭，并输出逐张叠加对照报告。"

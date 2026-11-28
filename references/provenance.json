@@ -1,0 +1,51 @@
+{
+  "historical_record": "Historical comparison run, original record retained offline.",
+  "method": "reference-first editing; source identity and outfit second",
+  "sources": [
+    {
+      "source": "Historical prompt archive",
+      "bundled": "references\\historical-prompts\\04.txt",
+      "sha256": "ae47b7110c2a3aa809e9e83e0fe8c4898b2778bedf2b0f6b4e46b8578e1f59ad"
+    },
+    {
+      "source": "Historical prompt archive",
+      "bundled": "references\\historical-prompts\\05.txt",
+      "sha256": "58c9073cf7368d9f56c42c250f177209268831493b80869a0003cc3133d17e88"
+    },
+    {
+      "source": "Historical prompt archive",
+      "bundled": "references\\historical-prompts\\05_head_correction.txt",
+      "sha256": "b326f30673c96dac3b64cce90f441d64c630fa7a318cd971bd7fc747c2c33d01"
+    },
+    {
+      "source": "Historical prompt archive",
+      "bundled": "references\\historical-prompts\\06.txt",
+      "sha256": "72069fb43ead9472cca15ab261c2e9badcc2e3e60392a2d124050b3413c8cb78"
+    },
+    {
+      "source": "Historical prompt archive",
+      "bundled": "references\\historical-prompts\\06_head_correction.txt",
+      "sha256": "df552b88a5401ed5e24e21abb5543058676d7a0ac4c4597f20227d7287fb213f"
+    },
+    {
+      "source": "Historical prompt archive",
+      "bundled": "references\\historical-prompts\\07.txt",
+      "sha256": "9c8861f7d0420042dbe95c9829d3e66acdd7723ec79aa408a9622a24319c0802"
+    },
+    {
+      "source": "Historical prompt archive",
+      "bundled": "references\\historical-prompts\\08.txt",
+      "sha256": "4e03a418af60db93c65ba281bb7d3974e506f944a2c20743744ef21c0c4cbac5"
+    },
+    {
+      "source": "Historical prompt archive",
+      "bundled": "references\\historical-prompts\\08_head_correction.txt",
+      "sha256": "99a85396c7f811f9ff824c14af2216e4d42b2fe00545695377bc8b068f2f73a9"
+    },
+    {
+      "source": "Historical prompt archive",
+      "bundled": "references\\historical-prompts\\08_head_fine_alignment.txt",
+      "sha256": "872ee56e2a44f8b65108381140c9a134b11db3461ba210dcd19045d97706d244"
+    }
+  ]
+}
